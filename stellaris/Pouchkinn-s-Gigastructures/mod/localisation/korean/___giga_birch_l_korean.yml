@@ -1014,6 +1014,8 @@
   mod_pc_birch_habitability: "버치 월드 거주 적합도" # 17394058579691353060
   trait_pc_birch_preference: "버치 월드 선호도" # 18170478876688826092
   trait_pc_birch_preference_desc: "\"$pc_birch$\"는 너무 방대해서 다양한 생물군계를 아우릅니다." # 5361476283123055071
+  trait_machine_pc_birch_preference: "$trait_pc_birch_preference$"
+  trait_machine_pc_birch_preference_desc: "$trait_pc_birch_preference_desc$"
   trait_auto_pc_birch_preference: "$pc_birch$ 돌연변이" # 16426015805717368727
   trait_auto_pc_birch_preference_tt: "$pc_birch$ 거주 적합도: §G100%§!\n$t$- $IDEAL_PREFERENCE_TT$" # 2718509675111107548
   trait_auto_pc_birch_preference_desc: "$trait_auto_hab_preference_desc$" # 232539336545340631
