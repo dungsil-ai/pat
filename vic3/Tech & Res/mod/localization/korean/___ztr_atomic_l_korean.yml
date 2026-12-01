@@ -41,7 +41,6 @@
   atomic_bomb_first_use.option: "#V #i 원자 시대#!#!에 오신 것을 환영합니다." # 1483177426125730456
   je_develop_nuclear_weapons: "#n 핵무기#! 프로그램" # 6457439731920976437
   je_nuclear_weapons_info_panel: "원자 시대" # 6201412611697490491
-  je_nuclear_weapons_info_panel_status: "[ROOT.GetCountry.GetAdjective] 핵 점수: [GetPlayer.MakeScope.Var('nuclear_strike_power_display').GetValue]" # 3505852026597036357
   launch_nuclear_weapons.1.tt: "@warning! [SCOPE.sCountry('nuclear_war_actor').GetAdjective] 핵 공격이 [SCOPE.sCountry('nuclear_war_target').GetName]에 가해졌습니다" # 4133311386875241938
   launch_nuclear_weapons.2.tt: "@warning! [SCOPE.sCountry('nuclear_war_target').GetAdjective] 에 대한 핵 공격 [SCOPE.sCountry('nuclear_war_actor').GetName]" # 9442364863952877215
   launch_nuclear_weapons.3.tt: "@warning! [SCOPE.sCountry('nuclear_war_actor').GetAdjective] 핵 공격이 [SCOPE.sCountry('nuclear_war_target').GetName]에 가해졌습니다" # 4133311386875241938
@@ -239,3 +238,4 @@
   ztr_research_center_project_available_tt: "No other Research Center programme is active"
   hydrogen_bomb_desc: "Thermonuclear weapons, also known as hydrogen bombs, represent the pinnacle of nuclear weapon technology. Unlike atomic bombs that rely solely on nuclear fission, thermonuclear weapons utilize a two-stage process that combines both fission and fusion reactions. The initial fission explosion generates the extreme temperatures and pressures necessary to ignite the fusion of hydrogen isotopes, resulting in an immensely powerful blast far exceeding that of traditional atomic bombs. The development of thermonuclear weapons has significantly altered the strategic landscape of global military power, introducing new considerations for deterrence, defense, and international relations.\n\nResearching it gives only the design: the thermonuclear weapons programme of our #v National Research Center#! must turn it into a working weapon."
   ztr_thermonuclear_capability_tt: "We have tested a #v thermonuclear weapon#!"
+  je_nuclear_weapons_info_panel_status: "[ROOT.GetCountry.GetAdjective] Nuclear Score: #v [ROOT.GetCountry.MakeScope.Var('nuclear_strike_power_display').GetValue|0]#!"
