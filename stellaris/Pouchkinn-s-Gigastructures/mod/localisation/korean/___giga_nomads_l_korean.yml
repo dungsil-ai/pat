@@ -148,6 +148,21 @@
   giga_harvested_neutronium_tt: "§R모든 $giga_arkship_harvest_neutronium$ 행동을 차단함§!" # 5614079452176197620
   GIGA_NOMAD_NEUTRONIUM_HARVEST_READY_TITLE: "$sm_giga_arkship_neutronium_harvester$ 사용 준비 완료" # 14271914904238137054
   GIGA_NOMAD_NEUTRONIUM_HARVEST_READY_DESC: "$giga_arkship_harvest_neutronium$의 재사용 대기시간이 종료되어 사용할 준비가 되었습니다." # 2862116790711682875
+  giga_tech_nomad_matrioshka_brain: "Centralized Arkship Computation"
+  giga_tech_nomad_matrioshka_brain_desc: "Our need for computation power grows even stronger, so our engineers have devised a massive supercomputer that sits in the spine of an Arkship, acting as a centralized computation center."
+  sm_giga_arkship_matrioshka_brain: "Mobile Matrioshka Core"
+  sm_giga_arkship_matrioshka_brain_desc: "A thick core of computational substrate forms the center of this massive supercomputer. Too large to elegantly fit inside the hull, it instead is placed in the spinal mount, surrounded by FTL relays to enable signal propagation speeds once considered impossible."
+  sm_giga_arkship_psionic_beacon: "$name_psychic_beacon$"
+  sm_giga_arkship_psionic_beacon_desc: "$psychic_beacon_3_DESC$"
+  sm_giga_arkship_psionic_beacon_tt: "$ARKSHIP_ACTION_HEADER$ $TABBED_NEW_LINE$['scripted_action:giga_arkship_activate_psionic_beacon']"
+  has_giga_arkship_psionic_beacon_tt: "Has a §Y$sm_giga_arkship_psionic_beacon$§!"
+  giga_arkship_psionic_beacon_menu_open_tt: "The $name_psychic_beacon$ is already active."
+  giga_arkship_psionic_beacon_needs_sublimate_tt: "Requires at least §Y20§! £giga_sr_psionic_sublimate£ $giga_sr_psionic_sublimate$"
+  GIGA_ARKSHIP_PSIONIC_BEACON: "$sm_giga_arkship_psionic_beacon$"
+  giga_arkship_activate_psionic_beacon: "Activate $name_psychic_beacon$"
+  giga_arkship_activate_psionic_beacon_desc: "§LThe beacon surges to life, and the psionic currents of the galaxy open to us.§!"
+  giga_arkship_activate_psionic_beacon_ship_button: "$edict_giga_psionic_beacon_menu$."
+  giga_arkship_activate_psionic_beacon_activity_key: "Activating $name_psychic_beacon$"
   unlock_module: "§HUnlock Module:§!"
   name_kugelblitz_nomad: "Miniature Kugelblitz Containment"
   giga_tech_kugelblitz_nomad: "$name_kugelblitz_nomad$"

@@ -348,7 +348,7 @@
   giga_menu.2.refresh: "§E설정   확인§!" # 14926521723580515096
   giga_menu.2.refresh.tooltip: "여기에서 활성 설정을 재확인할 수 있습니다." # 6324512554186551950
   giga_menu.1.name: ""
-  giga_menu.1.desc: "v 3.41.4"
+  giga_menu.1.desc: "v 3.41.5"
   giga_menu.10.title: "선호하는 플레이 방식을 선택하십시오" # 14429419548083863609
   giga_menu.10.confirm: "설정으로 게임 시작" # 1685778828121111228
   giga_menu.10.confirm.tooltip: "맞춤 설정 없이 선택된 구성 사용" # 15519851694962898986
@@ -1055,7 +1055,7 @@
   giga_menu_presets_patreon_28: "패트리온 : §MNINjad912§!" # 6410253876513550664
   giga_menu_presets_patreon_29: "패트리온: §M더 게이밍레이븐§!" # 11106536250650222164
   giga_menu_presets_patreon_30: "패트리온: §MZut0s§!" # 4074941560307168826
-  giga_menu_presets_patreon_31: "패트리온: §MMeolivia§!" # 18167751198116523736
+  giga_menu_presets_patreon_31: "Patreon: §MEvelynn§!"
   giga_menu_presets_patreon_32: "패트리온: §MDusk§!" # 6846976336823925178
   giga_menu_presets_patreon_34: "패트리온: §MSophia§!" # 13744131699732488280
   giga_menu_presets_patreon_35: "패트리온: §MFishum§!" # 8773338767798961714
@@ -1933,7 +1933,12 @@
   opinion_katzenland_my_planet: "우리 행성이 황폐화되었습니다" # 11727648748063911828
   opinion_katzenland_a_planet: "행성 황폐화" # 5527854864522194818
   decision_systemcraft_crew: "시스템크래프트 승무원 모집" # 3372950300693538522
-  decision_systemcraft_crew_desc: "이 행성에서 4,000명의 팝을 추출하여 시스템크래프트의 승무원으로 배치합니다." # 17753183697234486623
+  decision_systemcraft_crew_desc: "Keeping the Systemcraft's planetary thrusters lit and its Celestial Erasers charged takes a crew that outnumbers some empires. [this.GetName] will supply them, starting with whoever it can most easily spare."
+  decision_systemcraft_crew_effects: "Takes §Y4K§! £pop£ §HPops§! from [this.GetName] to crew the Systemcraft."
+  decision_systemcraft_crew_effects_short: "Takes §Y4K§! £pop£ §HPops§! from [this.GetName] to crew the Systemcraft\n\nTemporarily reduces £stability£ §RStability§!"
+  decision_systemcraft_crew_fail_tooltip: "$TRIGGER_FAIL$Fewer than §Y4.1K§! valid £pop£ §HPops§! to take as crew (cannot take Pre-Sapient, non-sapient Robot, Criminal, Purged or Bio-Trophy Pops)."
+  giga_planet_systemcraft_crew_taken: "Population Taken for Systemcraft"
+  giga_planet_systemcraft_crew_taken_desc: "A large segment of this world's population was recently taken to crew the Systemcraft, volunteers or not."
   decision_virtual_industry: "가상 산업 구역" # 3584069477884475195
   decision_virtual_industry_desc: "가상 현실의 이 구역을 산업 용도로 설정합니다." # 13554842971548510062
   decision_virtual_industry_effects: "지구 유형을 기본 자원 생산 지구로 변경합니다. 취소할 수 없습니다." # 3432339663383772860
@@ -2397,6 +2402,8 @@
   giga_psychic_beacon_disabled: "£menu_disabled£§R$name_psychic_beacon$§!" # 7792006742249616118
   must_have_shrouded_world: "우리 국경 내에 장막 세계가 있어야 합니다." # 9817424743227571324
   can_already_illuminate: "베일에 싸인 세계를 밝히는 능력을 이미 가지고 있지 않아야 합니다." # 5813640763799681994
+  cannot_illuminate_nomadic: "Nomadic empires cannot illuminate shrouded worlds."
+  cannot_dominate_nomadic: "Nomadic empires cannot hold dominated worlds."
   giga_sr_psionic_sublimate: "사이오닉 승화물" # 623577013729299719
   giga_sr_psionic_sublimate_desc: "승화된 영혼들로 이루어진 심오한 자원으로, $psychic_beacon_3$이(가) 사용합니다." # 6579826867289803364
   mod_country_base_giga_sr_psionic_sublimate_produces_add: "월간 $giga_sr_psionic_sublimate$" # 17814726120397663669
@@ -9360,7 +9367,7 @@
   GIGA_DT_CUSTODIAL_GREETING_01: "궁극적인 해답은 진정한 자유를 가져올 것입니다." # 7848961766898141289
   GIGA_DT_CUSTODIAL_GREETING_02: "제 대의의 필요성을 이해해 주셔서 기쁩니다." # 12893318357475382008
   GIGA_DT_OVERLORD_GREETING_01: "저를 믿으세요, 제가 끝내면 당신은 당신의 활동으로 돌아갈 수 있을 겁니다." # 5322081073995957100
-  GIGA_DT_MECH_OVERLORD_GREETING_01: "" # 17241709254077376921
+  GIGA_DT_MECH_OVERLORD_GREETING_01: ""
   giga_fallen_empire_megas.5012.name: "§H[giga_gamer_fe.GetName]§로부터의 통신입니다!" # 4741147001723742393
   giga_fallen_empire_megas.5012.desc: "귀관들은 우리의 세계 중 하나를 빼앗는 데 성공했군요. 축하합니다. 이제 그것을 우리에게서 지켜낼 수 있을지 봅시다." # 6526215805486384423
   giga_fallen_empire_megas.5012.a: "이것이 잘 끝날 것 같지는 않군요." # 5367956837527577036
@@ -10023,7 +10030,7 @@
   gigatechtree_desc: "프리셋 선택, 제국 프로필 선택 및 기타 여러 편의 기능이 포함된 모드의 §Y상호작용 기술 트리§!를 엽니다." # 7944010549975189258
   giga_fe_shield: "고대 방어막 투사기" # 5168791211141427033
   giga_fe_shield_tooltip: "이 고대 시설은 초강력 무기의 막대한 파괴력을 저지할 수 있는 성계 전체 방어막을 투사하고 있습니다." # 15344294143001027164
-  numeral_0_icon: "" # 17241709254077376921
+  numeral_0_icon: ""
   giga_allseeing_intel: "모든 것을 보는" # 16842855183706507214
   giga_allseeing_intel_desc: "고급 탐지 기술 덕분에 우리는 모든 것을 볼 수 있습니다." # 567749604649046388
   giga_pending_rework: "일시적으로 비활성화됨, 재작업 예정" # 17325575022214124805
