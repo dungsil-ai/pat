@@ -303,6 +303,7 @@
   giga_eawaf_has_sirens_secret: "마법적 매혹 연구" # 6128592503676756935
   giga_eawaf_has_psifusion_secret: "사이오닉 촉매 융합 연구" # 9015576947552409151
   giga_eawaf_has_psifusion_secret_tooltip: "파우스트의 사이오닉 간섭에 대한 이전 연구가 우리의 진척도를 높여줄 것입니다." # 10479237501974272894
+  giga_eawaf_dangerous_circumstance: "Strife Field is Affecting Us"
   sc_giga_eawaf_faust_shroud: "영적 장막" # 6751867216677231222
   giga_eawaf_sirens_megaphone_1: "차원 음파 지배자" # 12698528768462442818
   giga_eawaf_sirens_megaphone_1_DESC: "성간 거리 너머로 장막을 통해 강력한 정신 지배 '노래'를 증폭하고 중계하여 항성계 전체를 굴복시킬 수 있는 비전의 거대 구조물." # 17664683339146874094
