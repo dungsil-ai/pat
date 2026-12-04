@@ -818,3 +818,4 @@
   pm_automation_disabled_nuclear_power_plant: "$pm_automation_disabled_power_plant$"
   pm_pressurized_systems_nuclear_power_plant: "$pm_pressurized_systems_power_plant$" # 11060019940719512471
   pm_smart_grid_energy_management_nuclear_power_plant: "$pm_smart_grid_energy_management_power_plant$" # 17935976209481361676
+  pm_enzymatic_upcycling: "Enzymatic Upcycling"
