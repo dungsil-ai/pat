@@ -254,6 +254,8 @@
   zone_alderson_factory_desc: "지성체가 설계한 모든 고체 물체는 수백억 개의 우뚝 솟은 배기 굴뚝 사이 어딘가에서 찾을 수 있습니다. 어디에 있는지는 묻지 마십시오." # 1180699567114142134
   zone_alderson_fortress: "태양 방벽" # 1432919507780804367
   zone_alderson_fortress_desc: "행성 전체보다 더 많은 인구를 유지하는 군대를 수용하는 난공불락의 요새와 병영 네트워크입니다." # 5492976412051605717
+  zone_alderson_supertensile: "Hypertensile Weaving Radii"
+  zone_alderson_supertensile_desc: "Massive looms stretching across the radii of the disk, spinning massive filaments longer than stellar orbits."
   zone_alderson_research_physics: "항성 입자 가속기" # 2362348614216431349
   zone_alderson_research_physics_desc: "입자를 더욱 빠르게 가속할 수 있는 더 나은 방법을 끊임없이 연구합니다." # 3011360829211886967
   zone_alderson_research_society: "사회적 슈퍼 시뮬레이터" # 6208055005361914488

@@ -348,7 +348,7 @@
   giga_menu.2.refresh: "§E설정   확인§!" # 14926521723580515096
   giga_menu.2.refresh.tooltip: "여기에서 활성 설정을 재확인할 수 있습니다." # 6324512554186551950
   giga_menu.1.name: ""
-  giga_menu.1.desc: "v 3.41.6"
+  giga_menu.1.desc: "v 3.41.7"
   giga_menu.10.title: "선호하는 플레이 방식을 선택하십시오" # 14429419548083863609
   giga_menu.10.confirm: "설정으로 게임 시작" # 1685778828121111228
   giga_menu.10.confirm.tooltip: "맞춤 설정 없이 선택된 구성 사용" # 15519851694962898986
@@ -6882,8 +6882,8 @@
   giga_bulk_matter_cost_enabled: "£menu_enabled£거대구조물 대량 물질 비용\n\n대형 거대구조물 건설 시 £giga_sr_bulk_matter£ §H$giga_sr_bulk_matter$§!을(를) 소모하여 여러 행성을 해체해 재료를 확보하도록 할까요?\n\n§Y링월드§!, §Y마트료시카 두뇌§!, §Y$name_alderson$§!, §Y자작나무 세계§!, §Y준항성 소멸기§!, §Y초거대 E.H.O.F.§!, §Y니콜-다이슨 빔§!에 적용됩니다.\n\n비활성화 시, £giga_sr_bulk_matter£ §H$giga_sr_bulk_matter$§!은(는) 천체 인쇄에만 필요하게 됩니다." # 12347229943844977561
   giga_planet_bulking_disabled: "£menu_disabled£행성 확장\n\n£giga_sr_bulk_matter£ §H$giga_sr_bulk_matter$§!(을)를 사용하여 §Y거주 불가능한 암석 행성§!을 §Y크기 30§!까지 확장하고 §Y가스 거인§!을 헬리오폼화할 수 있게 해야 합니다." # 5540344449153128162
   giga_planet_bulking_enabled: "£menu_enabled£행성 대량 증식\n\n£giga_sr_bulk_matter£ §H$giga_sr_bulk_matter$§!를 사용하여 §Y거주 불가능한 암석 행성§!의 크기를 §Y30§!까지 늘리고 §Y가스 거인§!을 헬륨화할 수 있어야 할까요?" # 3561551843903255122
-  giga_celestial_printing_moon_disabled: "£menu_disabled£Attack Moon Fabricators\nShould Attack Moons be able to be 'printed' out with the Lunar Macro-Fabricator and its associated mechanics or not. Disabling this will disable §YBehemoth Planetcraft Fabricators§!."
-  giga_celestial_printing_moon_enabled: "£menu_enabled£Attack Moon Fabricators\nShould Attack Moons be able to be 'printed' out with the Lunar Macro-Fabricator and its associated mechanics or not. Disabling this will disable §YBehemoth Planetcraft Fabricators§!."
+  giga_celestial_printing_moon_disabled: "£menu_disabled£Attack Moon Fabricators\nShould Attack Moons be able to be 'printed' out with the Lunar Macro-Fabricator and its associated mechanics or not. Disabling this will disable §YBehemoth Planetcraft Fabricators§!.\n\nRequired to be enabled for the §Y$giga_systemcraft$§!."
+  giga_celestial_printing_moon_enabled: "£menu_enabled£Attack Moon Fabricators\nShould Attack Moons be able to be 'printed' out with the Lunar Macro-Fabricator and its associated mechanics or not. Disabling this will disable §YBehemoth Planetcraft Fabricators§!.\n\nRequired to be enabled for the §Y$giga_systemcraft$§!."
   attack_moon_bow_01_key: "척추 거대 무기" # 5494968168907189010
   attack_moon_mid_01_key: "행성체 포대" # 18344709440147737893
   attack_moon_stern_01_key: "행어 크러스트" # 7196356887154157257
@@ -8579,8 +8579,8 @@
   giga_strike_corvette_buff_tech_1: "giga_strike_corvette_buff_tech_1" # 1419740778531280303
   giga_strike_corvette_buff_tech_2: "giga_strike_corvette_buff_tech_2" # 4283393641231957685
   giga_strike_corvette_buff_maginot: "giga_strike_corvette_buff_maginot" # 15126671038288389572
-  giga_celestial_printing_planet_disabled: "£menu_disabled£Behemoth Planetcraft Fabricators\nShould Behemoth Planetcrafts be able to be \"printed\" out with the Behemoth Assembly Plant and its associated mechanics or not. Requires §YAttack Moon Fabricators§! to be enabled."
-  giga_celestial_printing_planet_enabled: "£menu_enabled£Behemoth Planetcraft Fabricators\nShould Behemoth Planetcrafts be able to be \"printed\" out with the Behemoth Assembly Plant and its associated mechanics or not. Requires §YAttack Moon Fabricators§! to be enabled."
+  giga_celestial_printing_planet_disabled: "£menu_disabled£Behemoth Planetcraft Fabricators\nShould Behemoth Planetcrafts be able to be \"printed\" out with the Behemoth Assembly Plant and its associated mechanics or not.\n\nRequires §YAttack Moon Fabricators§! to be enabled.\nRequired to be enabled for the §Y$giga_systemcraft$§!."
+  giga_celestial_printing_planet_enabled: "£menu_enabled£Behemoth Planetcraft Fabricators\nShould Behemoth Planetcrafts be able to be \"printed\" out with the Behemoth Assembly Plant and its associated mechanics or not.\n\nRequires §YAttack Moon Fabricators§! to be enabled.\nRequired to be enabled for the §Y$giga_systemcraft$§!."
   giga_tech_planet_assembly: "행성 규모 제작 프로토콜" # 8647200420317905468
   giga_tech_planet_assembly_desc: "달 거대 구조물 제작 방식을 대규모로 확장하면 단순한 공격 달이 아닌 완전한 베헤모스 행성 공예품을 제작할 수 있게 될 것입니다. 터무니없어 보일 수 있지만, 사전에 충분한 행성 물질을 수확한다면 충분히 가능할지도 모릅니다." # 11271167953120716779
   allow_planet_assembly: "§H메가스트럭처 해금:§! 거대 구조물 조립 시설" # 15687448333515844675

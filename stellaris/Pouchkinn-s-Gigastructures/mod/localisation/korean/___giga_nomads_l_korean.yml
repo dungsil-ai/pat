@@ -150,6 +150,8 @@
   GIGA_NOMAD_NEUTRONIUM_HARVEST_READY_DESC: "$giga_arkship_harvest_neutronium$의 재사용 대기시간이 종료되어 사용할 준비가 되었습니다." # 2862116790711682875
   giga_tech_nomad_matrioshka_brain: "Centralized Arkship Computation"
   giga_tech_nomad_matrioshka_brain_desc: "Our need for computation power grows even stronger, so our engineers have devised a massive supercomputer that sits in the spine of an Arkship, acting as a centralized computation center."
+  GIGA_ARKSHIP_NOMAD_MATRIOSHKA_BRAIN: "$sm_giga_arkship_matrioshka_brain$"
+  has_giga_arkship_matrioshka_brain_tt: "Has a §Y$sm_giga_arkship_matrioshka_brain$§!"
   sm_giga_arkship_matrioshka_brain: "Mobile Matrioshka Core"
   sm_giga_arkship_matrioshka_brain_desc: "A thick core of computational substrate forms the center of this massive supercomputer. Too large to elegantly fit inside the hull, it instead is placed in the spinal mount, surrounded by FTL relays to enable signal propagation speeds once considered impossible."
   sm_giga_arkship_psionic_beacon: "$name_psychic_beacon$"
