@@ -106,14 +106,10 @@
   goods_input_elgar_music_add_desc: "건물에서 소비되는 @elgar_music! 오락의 양" # 11660004447706810361
   goods_input_elgar_instruments_add: "@elgar_instruments! 악기 투입량" # 3539902674456993304
   goods_input_elgar_instruments_add_desc: "건물에서 소비되는 @elgar_instruments! 악기의 양" # 13434740222430367250
-  goods_input_air_travel_add: "@air_travel! 항공 여행 투입량" # 5103229420491411023
-  goods_input_air_travel_add_desc: "건물에서 소비되는 @air_travel! 항공 여행의 양" # 8361180936308332122
   goods_input_alloys_add: "@alloys! 합금 투입" # 3805677379160057561
   goods_input_alloys_add_desc: "건물에서 소비되는 @alloys! 합금의 양" # 14507725483863780713
   goods_input_water_add: "@water! 물 투입" # 9716105377853744329
   goods_input_water_add_desc: "건물에서 소비되는 @water! 물의 양" # 3708515668361857950
-  goods_input_fuel_cells_add: "@fuel_cells! 연료 전지 투입" # 10884049249938580941
-  goods_input_fuel_cells_add_desc: "건물에서 소비되는 @fuel_cells! 연료 전지의 양" # 4064531111421036145
   goods_input_pharmaceuticals_add: "@pharmaceuticals! 의약품 투입" # 6527510816699650899
   goods_input_pharmaceuticals_add_desc: "건물에서 소비되는 @pharmaceuticals! 의약품의 양" # 16489838676503468249
   goods_input_televisions_add: "@televisions! 텔레비전 투입" # 3584714215204557408
@@ -167,14 +163,10 @@
   goods_output_elgar_music_add_desc: "건물에서 생산되는 @elgar_music! 오락의 양" # 3121545219761232216
   goods_output_elgar_instruments_add: "@elgar_instruments! 악기 생산량" # 17602860159555832105
   goods_output_elgar_instruments_add_desc: "건물에서 생산되는 @elgar_instruments! 악기의 양" # 18295005390010071467
-  goods_output_air_travel_add: "@air_travel! 항공 여행 생산량" # 10926868173022697131
-  goods_output_air_travel_add_desc: "건물에서 생산되는 @air_travel! 항공 여행의 양" # 17980925926033200879
   goods_output_alloys_add: "@alloys! 합금 생산량" # 3133506522582261856
   goods_output_alloys_add_desc: "건물에서 생산되는 @alloys! 합금의 양" # 6477877232716083128
   goods_output_water_add: "@water! 식수 생산량" # 12231582390501938401
   goods_output_water_add_desc: "건물에서 생산되는 @water! 식수의 양" # 18380054348745869339
-  goods_output_fuel_cells_add: "@fuel_cells! 연료 전지 생산량" # 6299398774480289344
-  goods_output_fuel_cells_add_desc: "건물에서 생산되는 @fuel_cells! 연료 전지의 양" # 14724161573198989964
   goods_output_pharmaceuticals_add: "@pharmaceuticals! 의약품 생산량" # 16094422491087518347
   goods_output_pharmaceuticals_add_desc: "건물에서 생산되는 @pharmaceuticals! 의약품의 양" # 13252586751721540358
   goods_output_televisions_add: "@televisions! 텔레비전 생산량" # 1586956928318209497
@@ -235,8 +227,6 @@
   goods_input_furniture_add_desc: "건물에서 소비되는 @furniture! 가구의 양" # 2216469180688629129
   goods_input_interactive_entertainment_add: "@interactive_entertainment! 인터랙티브 엔터테인먼트 투입" # 5685162668896012798
   goods_input_interactive_entertainment_add_desc: "건물에서 소비되는 @interactive_entertainment! 인터랙티브 엔터테인먼트의 양" # 10412755468474490410
-  goods_input_luxury_automobiles_add: "@luxury_automobiles! 고급 차량 투입" # 9773343551679009205
-  goods_input_luxury_automobiles_add_desc: "건물에서 소비되는 @luxury_automobiles! 고급 차량의 양" # 16746030788849493442
   goods_input_luxury_clothes_add: "@luxury_clothes! 고급 의류 투입" # 2784383901460709294
   goods_input_luxury_clothes_add_desc: "건물에서 소비되는 @luxury_clothes! 고급 의류의 양" # 11060761472560552056
   goods_input_luxury_furniture_add: "@luxury_furniture! 고급 가구 투입" # 3124465385652393418
@@ -253,8 +243,6 @@
   goods_output_cosmetics_add_desc: "건물에서 생산되는 @cosmetics! 화장품의 양" # 6001841096370808952
   goods_output_interactive_entertainment_add: "@interactive_entertainment! 인터랙티브 엔터테인먼트 생산량" # 2083341290746608820
   goods_output_interactive_entertainment_add_desc: "건물에서 생산되는 @interactive_entertainment! 인터랙티브 엔터테인먼트의 양" # 5845001986426106879
-  goods_output_luxury_automobiles_add: "@luxury_automobiles! 고급 차량 생산량" # 17909441634972324311
-  goods_output_luxury_automobiles_add_desc: "건물에서 생산되는 @luxury_automobiles! 고급 차량의 양" # 12266708043287983250
   goods_output_on_demand_goods_add: "@on_demand_goods! 주문형 상품 생산량" # 16781717886829483672
   goods_output_on_demand_goods_add_desc: "건물에서 생산되는 @on_demand_goods! 주문형 상품의 양" # 15643324649542335072
   goods_output_rare_earths_add: "@rare_earths! 희토류 생산량" # 1427579594704039998
@@ -284,3 +272,9 @@
   goods_output_processors_add_desc: "The amount of @processors! Chips produced by buildings"
   goods_output_processors_mult: "@processors! Chips output"
   goods_output_processors_mult_desc: "A bonus or penalty to the amount of @processors! Chips produced by buildings"
+  goods_output_light_fuel_mult: "@light_fuel! Light Fuel output"
+  goods_output_light_fuel_mult_desc: "A bonus or penalty to the amount of @light_fuel! Light Fuel produced by buildings"
+  goods_output_heavy_fuel_mult: "@heavy_fuel! Heavy Fuel output"
+  goods_output_heavy_fuel_mult_desc: "A bonus or penalty to the amount of @heavy_fuel! Heavy Fuel produced by buildings"
+  goods_output_lubricant_mult: "@lubricant! Lubricants output"
+  goods_output_lubricant_mult_desc: "A bonus or penalty to the amount of @lubricant! Lubricants produced by buildings"

@@ -3,3 +3,7 @@
   institution_environmental_policy_desc: "배출량 규제, 자연 보호 및 생태계의 적극적인 복원." # 1578002145934435314
   country_institution_environmental_policy_max_investment_add: "최대 $institution_environmental_policy$ [concept_institution] 투자" # 18289898457619464193
   country_institution_environmental_policy_max_investment_add_desc: "$institution_environmental_policy$ [concept_institution]의 최대 투자 수준에 대한 보너스 또는 페널티" # 4280636574649853682
+  country_institution_higher_education_max_investment_add: "Max $institution_higher_education$ [concept_institution] Investment"
+  country_institution_higher_education_max_investment_add_desc: "A bonus or penalty to the maximum investment level of the $institution_higher_education$ [concept_institution]"
+  institution_higher_education: "Universities and R&D"
+  institution_higher_education_desc: "The nation's universities and research laboratories, turning educated citizens into researchers and new patents."

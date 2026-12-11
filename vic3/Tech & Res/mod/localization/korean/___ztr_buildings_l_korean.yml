@@ -1,5 +1,4 @@
 ﻿l_korean:
-  bg_natural_gas_extraction: "자연가스 매장량" # 2112153486143381600
   bg_water_farms: "유역" # 17302257506852107528
   bg_hydroponic_farms: "수경재배 농장" # 4919220508830028720
   bg_advancedores_mining: "고급 광석 광산" # 15999781728225908685
@@ -59,8 +58,6 @@
   building_rare_earths_mine_lens_option: "희토류 광산" # 7006751514977332725
   building_software_industry: "소프트웨어 산업" # 18286851467726140506
   building_software_industry_lens_option: "$building_software_industry$ 확장" # 18276695190515330232
-  building_group_bg_natural_gas_extraction_throughput_add: "천연가스 시추 시설 [concept_throughput]" # 6373321028129436070
-  building_group_bg_natural_gas_extraction_throughput_add_desc: "가스 시추장의 [concept_throughput]을 높입니다." # 12175530273999724304
   building_aircraft_industry_lens_option: "$building_aircraft_industry$" # 1590394480574895644
   building_alloys_plant_throughput_add: "합금 공장 [concept_throughput]" # 10334937228853760260
   building_alloys_plant_throughput_add_desc: "합금 공장의 [concept_throughput]를 증가시킵니다." # 9141648954770098033

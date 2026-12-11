@@ -39,10 +39,6 @@
   mechatronics_desc: "1969년 일본의 한 엔지니어에 의해 만들어진 메카트로닉스는 기계 공학, 전자 공학, 컴퓨터 과학을 지능형 시스템 설계에 초점을 맞춘 단일 학문으로 통합합니다. 컴퓨터를 기계에 나중에 추가하는 대신, 메카트로닉스 설계는 처음부터 이를 통합합니다. 이러한 전체론적 접근 방식은 실시간으로 감지, 계산, 작동할 수 있는 매우 효율적이고 적응력이 뛰어나며 자율적인 기계의 제작을 가능하게 합니다." # 2630167278505899174
   cnc_control: "CNC 제어" # 13555919223311232380
   cnc_control_desc: "컴퓨터가 등장하기 전, 밀링과 선반 작업은 숙련된 기계공이 수동으로 도구를 조작해야 했습니다. CNC는 디지털 설계를 기계의 모터를 제어하는 정확한 수치 좌표로 변환함으로써 이러한 패러다임을 바꾸었습니다. 1940년대 복잡한 헬리콥터 날개를 제조하기 위해 시작된 CNC는 완벽한 반복 정밀도를 갖춘 복잡하고 오차 없는 부품의 대량 생산을 가능하게 합니다." # 6866550640035227462
-  supermarket: "슈퍼마켓" # 13421771486820915978
-  supermarket_desc: "슈퍼마켓 모델은 점원이 고객을 대신해 상품을 모아주던 방식을 없애 소매업에 완전히 혁명을 일으켰습니다. 대신 쇼핑객은 카트를 사용하여 포장된 식품과 가정용품이 가득한 넓은 통로를 자유롭게 둘러봅니다. 1916년 피글리 위글리(Piggly Wiggly)가 개척한 이 셀프 서비스 개념은 인건비와 가격을 절감하여 대량 소비 문화를 창조했습니다." # 5378766460624274887
-  fast_food: "패스트 푸드" # 2795727747491041832
-  fast_food_desc: "도시 생활이 가속화되면서 전통적인 앉아서 먹는 식사는 종종 요리 효율성으로 대체되었습니다. 패스트푸드는 공장 조립 라인의 원리를 상업용 주방에 적용하여 영양가보다 속도, 표준화, 저비용을 우선시합니다. 1950년대에 대중화된 맥도날드와 같은 프랜차이즈들은 이 모델을 전 세계적인 현상으로 만들었습니다." # 2130397622334322125
   home_delivery_networks: "가정 배달망" # 2483741783671046215
   home_delivery_networks_desc: "가정 배달 네트워크는 전통적인 상점을 완전히 우회하고 컴퓨터화된 재고 관리와 전문 차량 함대를 통합하여 소비의 물류를 변화시킵니다. 이 시스템은 편의성을 극대화하지만, 소비자 수요에 거의 실시간으로 대응해야 하므로 복잡한 알고리즘 경로 설정과 방대한 노동력에 크게 의존합니다." # 973622450991372807
   laser: "레이저" # 1099641293225216046
@@ -198,7 +194,6 @@
   sea_water_desalination: "해수 담수화" # 10579416409239405766
   sea_water_desalination_desc: "해수 담수화는 해수에서 염분과 불순물을 제거하여 담수를 생산하는 과정으로, 역삼투압 및 증류와 같은 다양한 기술을 활용합니다. 이 방법은 건조 지역 및 담수 자원이 제한적인 지역에 식수를 공급하는 데 매우 중요합니다." # 6956964806782211705
   fast_modular_furniture: "신속한 모듈식 가구" # 17126185903373797182
-  fast_modular_furniture_desc: "빠른 모듈식 가구는 혁신적인 디자인으로 가구 산업에 혁명을 일으키며, 신속한 조립과 맞춤화를 가능하게 하여 현대적인 생활 방식과 선호를 충족시킵니다. 이케아는 이 분야의 선구자였으며, 어떤 공간에도 쉽게 적용할 수 있는 다양하고 세련되며 기능적인 가구 솔루션을 제공했습니다." # 5682035419267829221
   wind_turbines: "풍력 터빈" # 3690498900052434645
   wind_turbines_desc: "풍력 터빈은 바람의 운동 에너지를 기계 에너지로 전환하고, 이를 다시 전기로 변환할 수 있는 장치입니다. 이들은 재생 에너지 생산에 중추적인 역할을 하며, 더욱 지속 가능하고 환경 친화적인 전력 공급에 기여합니다." # 5714070938894164561
   lithium_battery: "리튬 이온 배터리" # 17856772667939423457
@@ -515,7 +510,6 @@
   country_unlocks_ztr_un_vote_commitment_against_bool_desc: "During the last months of a UN vote, a great power can ask a member that has not voted yet to commit its vote #N against#! the proposal through this [concept_treaty] Article."
   high_definition_television: "Liquid Crystal Displays"
   high_definition_television_desc: "Liquid Crystal Displays replace the bulky cathode tube with a thin panel of liquid crystals that filter a backlight. Flat, light and power-efficient, they made high definition affordable and, during the 2000s, pushed the cathode tube out of televisions and computer monitors."
-  country_ztr_patents_mult: "[Concept('concept_ztr_patents','$concept_ztr_patents|q$')]"
   country_ztr_patents_mult_desc: "Increases the [Concept('concept_ztr_patents','$concept_ztr_patents|q$')] filed each year in every sector."
   ztr_patents_unlocked_tt: "@warning! Unlocks [Concept('concept_ztr_patents','$concept_ztr_patents|q$')]: with a [GetBuildingType('building_research_center').GetName], our industries file them in #v 14#! sectors, and the sectors of our current research speed it up."
   country_ztr_research_agreements_mult: "Research Agreement effects"
@@ -523,3 +517,17 @@
   nuclear_fusion_reactor_desc: "Nuclear fusion , the process that powers the sun , has long been the ultimate goal of energy research. By fusing hydrogen isotopes (deuterium and tritium) at extreme temperatures, a fusion reactor produces a staggering amount of energy with minimal radioactive waste and no carbon emissions. This technology represents the pinnacle of nuclear science, promising virtually limitless clean energy.\n\nResearching it gives only the design: we must complete the fusion programme of our #v National Research Center#!, or buy the process, before we can build fusion power plants."
   photovoltaic_effect: "Silicon Solar Cells"
   photovoltaic_effect_desc: "The photovoltaic effect is the generation of an electric voltage in a material exposed to light. Observed by Edmond Becquerel in 1839 and later explained by Einstein's theory of the photoelectric effect, it remained a laboratory curiosity until 1954, when Bell Labs built the first practical Silicon Solar Cell. Panels of such cells convert sunlight directly into electricity, with no fuel and no moving parts, opening the way to solar power plants."
+  country_ztr_patents_mult: "@ztr_patents! [Concept('concept_ztr_patents','$concept_ztr_patents|q$')]"
+  advanced_nuclear_fuel_cycle: "Advanced Nuclear Fuel Cycles"
+  advanced_nuclear_fuel_cycle_desc: "An ordinary reactor burns less than one percent of the [GetGoods('good_uranium').GetName] dug out of the ground. Fast breeder reactors, cooled by liquid sodium so that their neutrons stay fast, turn the rest into new plutonium fuel: America's EBR-I lit its first light bulbs in 1951, and the Soviet BN-600 and France's Superphénix scaled the idea up, though sodium leaks and fires kept them costly and temperamental. Thorium offers a second path. Plentiful in the monazite sands mined for [GetGoods('rare_earths').GetName], it breeds uranium-233 once a fissile charge starts the reaction, as the breeder core of Shippingport showed in 1977 and as India's three-stage programme still pursues."
+  fourth_nuclear_reactor: "Gen IV Nuclear Reactor"
+  fourth_nuclear_reactor_desc: "In 2001 a group of nations founded the Generation IV International Forum to choose the reactors that would follow the light water fleet. Its six designs, cooled by sodium, lead, helium, molten salt or supercritical water, run hotter than any earlier plant, burn much of their own waste in closed fuel cycles and shut down safely without operators or outside power. Russia's BN-800 and China's pebble-bed reactor at Shidao Bay were among the first of their kind to feed a grid, opening the last chapter of fission before fusion."
+  fast_modular_furniture_desc: "Particleboard and fibreboard, bonded with synthetic resin from wood chips and sawdust, make furniture cheap, light and quick to assemble. Flat-pack designs sold for home assembly, pioneered by IKEA, bring modern and customizable furniture within reach of ordinary households."
+  food_biotechnology: "Food Biotechnology"
+  food_biotechnology_desc: "In the 1970s food scientists turned to the fermenter. Microbes grown on starch, sugar or even methanol could yield protein far faster than any herd: Britain's ICI built its Pruteen plant for single-cell protein, and Rank Hovis McDougall grew a filamentous fungus into mycoprotein, sold as Quorn from 1985. Industrial enzymes turned maize starch into cheap high-fructose syrup, and aspartame, approved in the early 1980s, sweetened soft drinks without [GetGoods('sugar').GetName]. Such foods never displaced fields and pastures, but they turned a small share of the world's [GetGoods('meat').GetName] and sugar into products of the chemical industry."
+  cellular_agriculture: "Cellular Agriculture"
+  cellular_agriculture_desc: "Cellular agriculture grows animal products from cells instead of animals. A few muscle cells taken from a living animal multiply in bioreactors, fed with nutrients and growth factors and shaped on edible scaffolds, until they form tissue that can be cooked and eaten. The first cultured beef burger, made by Mark Post's laboratory in Maastricht, was tasted in London in 2013; in 2020 Singapore became the first country to approve cultivated chicken for sale. Costly and hard to scale, cultured [GetGoods('meat').GetName] promises meat without slaughter and with far less land and water."
+  supermarket: "Consumer Packaging"
+  supermarket_desc: "Cellophane, waxed cartons, aluminium foil and the tin can turned loose goods into sealed, branded units that could be stacked, shipped and sold without a clerk weighing them out. Packaging lines filled and wrapped thousands of units an hour, and insulated wrappings kept chilled and frozen food safe from the factory to the shelf. Self-service stores such as Piggly Wiggly, opened in 1916, were built around these pre-packaged goods, and mass consumption followed."
+  fast_food: "Processed Food"
+  fast_food_desc: "Food factories moved from preserving food to engineering it. Flavourings, sweeteners, emulsifiers and preservatives let manufacturers turn cheap grain, sugar and fat into soft drinks, snacks and ready meals with a long shelf life and the same taste in every package. Swanson's TV dinner of 1953 and the standardised menus of the fast food chains made this industrial diet a global habit."

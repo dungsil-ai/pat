@@ -6,7 +6,6 @@
   pm_mendelejev_butadiene: "부타다이엔" # 11367948642787449566
   pmg_automation_building_nuclear_power_plant: "자동화" # 18411738171978629847
   pm_nuclear_first_generation: "1세대" # 18374114650832203015
-  pm_nuclear_second_generation: "2세대" # 15393476344897320785
   pmg_geothermal_reactor: "지열 반응로" # 14433783612308681368
   pm_geothermal_turbine: "지열 터빈" # 4854560334655354025
   pmg_automation_building_geothermal_power_plant: "자동화" # 18411738171978629847
@@ -154,11 +153,9 @@
   pm_basic_homeappliances: "기본 가전제품" # 6721234034527463603
   pm_bronze_tools: "청동 도구" # 13840403896187281172
   pm_modern_tools: "근대적 도구" # 1464445827256599994
-  pm_nuclear-fission_plant: "Nuclear Reactor"
   pmg_base_building_telecommunications: "통신" # 3115444686459672923
   pm_manual_operators_network_building_telecommunications: "수동 조작원 네트워크" # 16962572162497495543
   pm_national_radio_network_building_telecommunications: "국가 라디오 네트워크" # 3024629185225111617
-  pm_mass_broadcasting_network_building_telecommunications: "대중 방송망" # 9810878278643667407
   pm_satellite_communications_network_building_telecommunications: "위성 통신망" # 1802290853112651880
   pm_internet_global_network_building_telecommunications: "인터넷 글로벌 네트워크" # 15216832533823405067
   pmg_entertainment_type: "오락 종류" # 5232376900064945487
@@ -395,8 +392,6 @@
   pm_digital_data_on_premises_heavy_industry_software: "디지털 데이터 온프레미스" # 1487727957435063545
   pm_internet_data_reporting_heavy_industry_software: "인터넷 데이터 보고" # 12301346942221092580
   pm_internet_data_optimization_heavy_industry_software: "클라우드 데이터 최적화" # 3163034493859488736
-  pm_no_selective_breeding: "번식" # 16705046561968128489
-  pm_no_selective_breeding_livestock_ranch: "선택적 교배 없음" # 16973571841870817627
   pm_genetic_analysis_breeding: "유전 분석" # 17136391295976659763
   pm_hormonal_feedlots: "호르몬 비육장" # 9683055781809952383
   pm_conveyor_belt_abattoirs: "컨베이어 벨트 도축장" # 2229496952021074285
@@ -431,7 +426,6 @@
   pm_digital_sound_devices: "디지털 음향 기기" # 17038167508917249532
   pm_no_televisions: "텔레비전 없음" # 13388633192361399351
   pm_touch_tone_telephones: "터치 톤 전화기" # 185040204585441886
-  pm_nuclear_third_generation: "3세대" # 12271275198156647552
   pm_assembly_lines_building_electrics_industry: "조립 라인" # 4279296270535528751
   pm_advanced_assembly_lines_building_electrics_industry: "고급 조립 라인" # 9416223957800701698
   pm_robotic_building_electrics_industry: "로봇 조립 라인" # 3664357297072673262
@@ -726,12 +720,10 @@
   pm_coal-fired_plant_2: "Coal-Fired Plant"
   pm_oil-fired_plant_2: "Oil-Fired Plant"
   pm_gas-fired_plant_2: "Gas-Fired Plant"
-  pm_nuclear-fission_plant_2: "Nuclear Fission Plant"
   pm_early_power_plant_3: "초기 발전소" # 6380192581025988561
   pm_coal-fired_plant_3: "Coal-Fired Plant"
   pm_oil-fired_plant_3: "Oil-Fired Plant"
   pm_gas-fired_plant_3: "Gas-Fired Plant"
-  pm_nuclear-fission_plant_3: "Nuclear Fission Plant"
   pm_geothermal_turbine_2: "지열 터빈" # 4854560334655354025
   pm_geothermal_turbine_3: "지열 터빈" # 4854560334655354025
   pmg_carbon_capture_building_oil_rig: "탄소 포집" # 361469759085402873
@@ -809,13 +801,26 @@
   pm_un_headquarters: "United Nations Headquarters"
   pm_hd_televisions: "Flat Screen LCD TV"
   pm_smart_televisions: "OLED Smart TV"
-  pmg_base_building_nuclear_power_plant: "Nuclear Reactor"
-  pmg_refining_building_nuclear_power_plant: "$pmg_refining_building_power_plant$"
-  pmg_power_transmission_nuclear: "$pmg_power_transmission$"
-  pm_direct_current_nuclear: "$pm_direct_current$"
-  pm_half_current_nuclear: "$pm_half_current$"
-  pm_alternating_current_nuclear: "$pm_alternating_current$"
   pm_automation_disabled_nuclear_power_plant: "$pm_automation_disabled_power_plant$"
   pm_pressurized_systems_nuclear_power_plant: "$pm_pressurized_systems_power_plant$" # 11060019940719512471
   pm_smart_grid_energy_management_nuclear_power_plant: "$pm_smart_grid_energy_management_power_plant$" # 17935976209481361676
   pm_enzymatic_upcycling: "Enzymatic Upcycling"
+  pm_bulk_emulsion_explosives: "Bulk Emulsion Explosives"
+  pmg_base_building_nuclear_power_plant: "Reactor Generation"
+  pmg_refining_building_nuclear_power_plant: "Nuclear Fuel"
+  pm_nuclear-fission_plant: "Generation I Reactor"
+  pm_nuclear_second_generation: "Generation II Reactor"
+  pm_nuclear_third_generation: "Generation III Reactor"
+  pm_nuclear_fourth_generation: "Generation IV Reactor"
+  pm_nuclear_fuel_uranium: "Enriched Uranium"
+  pm_nuclear_fuel_sodium: "Sodium-Cooled Fast Breeder"
+  pm_nuclear_fuel_thorium: "Thorium Fuel Cycle"
+  pm_engineered_wood_mills: "Engineered Wood Mills"
+  pm_planned_forest_management: "Planned Forest Management"
+  pm_no_selective_breeding: "No Selective Breeding"
+  pmg_food_chemistry: "Food Chemistry"
+  pm_no_food_chemistry: "No Food Chemistry"
+  pm_artificial_sweeteners: "Artificial Sweeteners"
+  pm_single_cell_proteins: "Single-Cell Proteins"
+  pm_cultured_meat: "Cultured Meat"
+  pm_fish_farming: "Fish Farming"
